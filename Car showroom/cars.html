@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cars | Astra Motors</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://cdn.pixabay.com">
+  <link rel="stylesheet" href="styles.css?v=20261024-fix1">
+</head>
+<body data-page="cars">
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-mark">AM</div>
+    <div class="loader-line"></div>
+  </div>
+
+  <header class="nav-shell" id="siteHeader">
+    <a class="brand" href="index.html" aria-label="Astra Motors home">
+      <span class="brand-mark">AM</span>
+      <span>Astra Motors</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="cars.html">Cars</a>
+      <a href="compare.html">Compare</a>
+      <a href="emi.html">EMI</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark or light theme">
+      <span class="theme-toggle-track"></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="page-head page-head-media">
+      <video class="head-video" autoplay muted loop playsinline poster="https://cdn.pixabay.com/video/2021/09/13/88481-606110665_tiny.jpg">
+        <source src="https://cdn.pixabay.com/video/2021/09/13/88481-606110665_large.mp4" type="video/mp4">
+      </video>
+      <div class="page-head-overlay"></div>
+      <div class="page-head-content reveal">
+        <p class="eyebrow">Car Listing</p>
+        <h1>Pick your next performance machine.</h1>
+        <p>Filter, sort, like and open every model into its own immersive details page.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="toolbar glass-panel">
+        <label>
+          <span>Search</span>
+          <input id="searchInput" type="search" placeholder="BMW, Mustang, Lamborghini">
+        </label>
+        <label>
+          <span>Fuel</span>
+          <select id="fuelFilter">
+            <option value="all">All fuel types</option>
+          </select>
+        </label>
+        <label>
+          <span>Body</span>
+          <select id="bodyFilter">
+            <option value="all">All body types</option>
+          </select>
+        </label>
+        <label>
+          <span>Sort</span>
+          <select id="sortSelect">
+            <option value="featured">Featured</option>
+            <option value="price-low">Price: low to high</option>
+            <option value="price-high">Price: high to low</option>
+            <option value="power-high">Horsepower</option>
+            <option value="speed-high">Top speed</option>
+          </select>
+        </label>
+      </div>
+      <div class="car-grid" id="carGrid"></div>
+      <p class="empty-state glass-panel" id="emptyState" hidden>No cars match your filters.</p>
+    </section>
+  </main>
+
+  <script src="database.js?v=20261024-fix1"></script>
+  <script src="script.js?v=20261024-fix1"></script>
+</body>
+</html>

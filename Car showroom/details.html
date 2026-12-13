@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Details | Astra Motors</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://cdn.pixabay.com">
+  <link rel="stylesheet" href="styles.css?v=20261024-fix1">
+</head>
+<body data-page="details">
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-mark">AM</div>
+    <div class="loader-line"></div>
+  </div>
+
+  <header class="nav-shell" id="siteHeader">
+    <a class="brand" href="index.html" aria-label="Astra Motors home">
+      <span class="brand-mark">AM</span>
+      <span>Astra Motors</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="cars.html">Cars</a>
+      <a href="compare.html">Compare</a>
+      <a href="emi.html">EMI</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark or light theme">
+      <span class="theme-toggle-track"></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="detail-hero">
+      <div class="detail-image-stage">
+        <img id="detailMainImage" alt="">
+        <div class="detail-image-glow" aria-hidden="true"></div>
+        <div class="slider-controls">
+          <button class="icon-btn" id="prevImage" type="button" aria-label="Previous image">Prev</button>
+          <button class="icon-btn" id="nextImage" type="button" aria-label="Next image">Next</button>
+        </div>
+      </div>
+      <div class="detail-panel glass-panel reveal">
+        <p class="eyebrow" id="detailFuel">Performance</p>
+        <h1 id="detailName">Loading car</h1>
+        <p class="detail-price" id="detailPrice"></p>
+        <div class="mini-specs" id="detailMiniSpecs"></div>
+        <div class="detail-actions">
+          <button class="btn btn-primary" id="engineButton" type="button">Engine Sound</button>
+          <a class="btn btn-ghost" id="bookButton" href="emi.html">Buy / Book Now</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section detail-content">
+      <div>
+        <div class="section-kicker">Interior</div>
+        <div class="interior-grid" id="interiorGrid"></div>
+      </div>
+      <div class="spec-feature-grid">
+        <article class="glass-panel detail-card">
+          <h2>Specifications</h2>
+          <dl class="spec-list" id="specList"></dl>
+        </article>
+        <article class="glass-panel detail-card">
+          <h2>Features</h2>
+          <ul class="feature-list" id="featureList"></ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="database.js?v=20261024-fix1"></script>
+  <script src="script.js?v=20261024-fix1"></script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel | Astra Motors</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css?v=20261024-fix1">
+</head>
+<body data-page="admin">
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-mark">AM</div>
+    <div class="loader-line"></div>
+  </div>
+
+  <header class="nav-shell" id="siteHeader">
+    <a class="brand" href="index.html" aria-label="Astra Motors home">
+      <span class="brand-mark">AM</span>
+      <span>Astra Motors</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="cars.html">Cars</a>
+      <a href="compare.html">Compare</a>
+      <a href="emi.html">EMI</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark or light theme">
+      <span class="theme-toggle-track"></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="page-head admin-head">
+      <div class="page-head-content reveal">
+        <p class="eyebrow">Admin Panel</p>
+        <h1>Manage the showroom inventory.</h1>
+        <p>Add cars, update prices, upload images, edit records and delete listings.</p>
+      </div>
+    </section>
+
+    <section class="section admin-section">
+      <div class="glass-panel login-panel" id="loginPanel">
+        <p class="eyebrow">Secure Entry</p>
+        <h2>Admin login</h2>
+        <form id="loginForm">
+          <label>
+            <span>Username</span>
+            <input id="adminUser" type="text" autocomplete="username" required>
+          </label>
+          <label>
+            <span>Password</span>
+            <input id="adminPass" type="password" autocomplete="current-password" required>
+          </label>
+          <button class="btn btn-primary" type="submit">Unlock Panel</button>
+          <p class="form-note">Demo login: admin / neon@123</p>
+        </form>
+      </div>
+
+      <div class="admin-workspace" id="adminWorkspace" hidden>
+        <form class="glass-panel admin-form" id="carForm">
+          <div class="form-title">
+            <div>
+              <p class="eyebrow">Inventory Editor</p>
+              <h2 id="formTitle">Add a car</h2>
+            </div>
+            <button class="btn btn-ghost" id="resetForm" type="button">New Car</button>
+          </div>
+          <input id="editId" type="hidden">
+          <div class="form-grid">
+            <label>
+              <span>Name</span>
+              <input id="carName" type="text" placeholder="BMW M4 Competition" required>
+            </label>
+            <label>
+              <span>Price Label</span>
+              <input id="priceLabel" type="text" placeholder="₹1.20 Cr" required>
+            </label>
+            <label>
+              <span>Price in Rupees</span>
+              <input id="priceValue" type="number" min="1" step="10000" required>
+            </label>
+            <label>
+              <span>Horsepower</span>
+              <input id="horsepower" type="number" min="1" required>
+            </label>
+            <label>
+              <span>Top Speed</span>
+              <input id="topSpeed" type="number" min="1" required>
+            </label>
+            <label>
+              <span>Mileage / Range Value</span>
+              <input id="mileageValue" type="number" min="1" step="0.1" required>
+            </label>
+            <label>
+              <span>Fuel Type</span>
+              <select id="fuelType">
+                <option>Petrol</option>
+                <option>Electric</option>
+                <option>Hybrid</option>
+                <option>Diesel</option>
+              </select>
+            </label>
+            <label>
+              <span>Engine</span>
+              <input id="engine" type="text" placeholder="3.0L Twin-turbo inline-6" required>
+            </label>
+          </div>
+          <label>
+            <span>Cover Image URL</span>
+            <input id="imageUrl" type="url" placeholder="https://images.unsplash.com/...">
+          </label>
+          <label>
+            <span>Upload Cover Image</span>
+            <input id="imageUpload" type="file" accept="image/*">
+          </label>
+          <label>
+            <span>Features</span>
+            <textarea id="featuresInput" rows="4" placeholder="One feature per line"></textarea>
+          </label>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Save Car</button>
+            <button class="btn btn-danger" id="resetInventory" type="button">Reset Inventory</button>
+          </div>
+        </form>
+
+        <div class="glass-panel admin-list">
+          <div class="form-title">
+            <div>
+              <p class="eyebrow">Live Stock</p>
+              <h2>Cars in showroom</h2>
+            </div>
+            <button class="btn btn-ghost" id="logoutButton" type="button">Logout</button>
+          </div>
+          <div class="admin-cars" id="adminCars"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="database.js?v=20261024-fix1"></script>
+  <script src="script.js?v=20261024-fix1"></script>
+</body>
+</html>

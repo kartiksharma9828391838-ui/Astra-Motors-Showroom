@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Astra Motors | Cyber Luxury Showroom</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://cdn.pixabay.com">
+  <link rel="stylesheet" href="styles.css?v=20261024-fix1">
+</head>
+<body data-page="home">
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-mark">AM</div>
+    <div class="loader-line"></div>
+  </div>
+
+  <header class="nav-shell" id="siteHeader">
+    <a class="brand" href="index.html" aria-label="Astra Motors home">
+      <span class="brand-mark">AM</span>
+      <span>Astra Motors</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="cars.html">Cars</a>
+      <a href="compare.html">Compare</a>
+      <a href="emi.html">EMI</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark or light theme">
+      <span class="theme-toggle-track"></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <video class="hero-video" autoplay muted loop playsinline poster="https://cdn.pixabay.com/video/2021/09/13/88481-606110665_tiny.jpg">
+        <source src="https://cdn.pixabay.com/video/2021/09/13/88481-606110665_large.mp4" type="video/mp4">
+      </video>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">Cyber Luxury Showroom</p>
+        <h1>Neon performance, crafted for obsession.</h1>
+        <p class="hero-copy">
+          Explore elite BMW, Mustang, Porsche and Lamborghini machines with immersive details,
+          comparison tools, EMI planning and a private admin console.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="cars.html">Explore Cars</a>
+          <a class="btn btn-ghost" href="compare.html">Compare Models</a>
+        </div>
+        <div class="hero-stats" aria-label="Showroom highlights">
+          <div>
+            <strong id="heroStatPower">640 HP</strong>
+            <span>Peak power</span>
+          </div>
+          <div>
+            <strong id="heroStatElectric">6+</strong>
+            <span>Electric models</span>
+          </div>
+          <div>
+            <strong id="heroStatTotal">50+</strong>
+            <span>Showroom cars</span>
+          </div>
+        </div>
+      </div>
+      <aside class="hero-rail glass-panel reveal reveal-delay" id="heroRail" aria-label="Featured car slider"></aside>
+    </section>
+
+    <section class="section split-section">
+      <div class="section-kicker">Featured Stock</div>
+      <div class="section-heading">
+        <h2>Garage icons, staged in neon.</h2>
+        <p>Every card opens into a dedicated details page with fullscreen images, interiors, specs, features and engine audio simulation.</p>
+      </div>
+      <div class="car-grid compact-grid" id="featuredGrid"></div>
+    </section>
+
+    <section class="section luxury-band">
+      <div class="band-copy reveal">
+        <p class="eyebrow">Premium Toolkit</p>
+        <h2>Choose faster, smarter and with style.</h2>
+      </div>
+      <div class="feature-strip">
+        <a class="feature-tile glass-panel" href="compare.html">
+          <span>01</span>
+          <strong>Car Comparison</strong>
+          <p>Speed, mileage, price and power side by side.</p>
+        </a>
+        <a class="feature-tile glass-panel" href="emi.html">
+          <span>02</span>
+          <strong>EMI Calculator</strong>
+          <p>Down payment, tenure and interest in one view.</p>
+        </a>
+        <a class="feature-tile glass-panel" href="admin.html">
+          <span>03</span>
+          <strong>Admin Panel</strong>
+          <p>Add, edit, upload and delete showroom cars.</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <script src="database.js?v=20261024-fix1"></script>
+  <script src="script.js?v=20261024-fix1"></script>
+</body>
+</html>

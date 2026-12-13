@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compare Cars | Astra Motors</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css?v=20261024-fix1">
+</head>
+<body data-page="compare">
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-mark">AM</div>
+    <div class="loader-line"></div>
+  </div>
+
+  <header class="nav-shell" id="siteHeader">
+    <a class="brand" href="index.html" aria-label="Astra Motors home">
+      <span class="brand-mark">AM</span>
+      <span>Astra Motors</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="cars.html">Cars</a>
+      <a href="compare.html">Compare</a>
+      <a href="emi.html">EMI</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark or light theme">
+      <span class="theme-toggle-track"></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="page-head compare-head">
+      <div class="page-head-content reveal">
+        <p class="eyebrow">Comparison</p>
+        <h1>Speed, power, price and mileage in one arena.</h1>
+        <p>Select two cars and compare the numbers that matter before booking.</p>
+      </div>
+    </section>
+
+    <section class="section compare-section">
+      <div class="compare-picker glass-panel">
+        <label>
+          <span>Car A</span>
+          <select id="compareA"></select>
+        </label>
+        <label>
+          <span>Car B</span>
+          <select id="compareB"></select>
+        </label>
+        <label>
+          <span>Car C</span>
+          <select id="compareC"></select>
+        </label>
+      </div>
+      <div class="compare-grid" id="compareCards"></div>
+      <div class="compare-table glass-panel" id="compareTable"></div>
+    </section>
+  </main>
+
+  <script src="database.js?v=20261024-fix1"></script>
+  <script src="script.js?v=20261024-fix1"></script>
+</body>
+</html>

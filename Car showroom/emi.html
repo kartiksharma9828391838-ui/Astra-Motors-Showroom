@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EMI Calculator | Astra Motors</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css?v=20261024-fix1">
+</head>
+<body data-page="emi">
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-mark">AM</div>
+    <div class="loader-line"></div>
+  </div>
+
+  <header class="nav-shell" id="siteHeader">
+    <a class="brand" href="index.html" aria-label="Astra Motors home">
+      <span class="brand-mark">AM</span>
+      <span>Astra Motors</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="cars.html">Cars</a>
+      <a href="compare.html">Compare</a>
+      <a href="emi.html">EMI</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark or light theme">
+      <span class="theme-toggle-track"></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="page-head emi-head">
+      <div class="page-head-content reveal">
+        <p class="eyebrow">EMI Calculator</p>
+        <h1>Plan the booking before the drive.</h1>
+        <p>Choose a car, enter down payment and tenure, then see the estimated monthly EMI instantly.</p>
+      </div>
+    </section>
+
+    <section class="section emi-layout">
+      <form class="glass-panel emi-form" id="emiForm">
+        <label>
+          <span>Car</span>
+          <select id="emiCar"></select>
+        </label>
+        <label>
+          <span>Car Price</span>
+          <input id="emiPrice" type="text" readonly>
+        </label>
+        <label>
+          <span>Down Payment</span>
+          <input id="downPayment" type="number" min="0" step="50000">
+        </label>
+        <label>
+          <span>Tenure: <strong id="monthLabel">36 months</strong></span>
+          <input id="monthsRange" type="range" min="12" max="84" value="36" step="6">
+        </label>
+        <label>
+          <span>Interest Rate</span>
+          <input id="interestRate" type="number" min="1" max="25" value="9.5" step="0.1">
+        </label>
+      </form>
+      <aside class="glass-panel emi-result">
+        <p class="eyebrow">Estimated EMI</p>
+        <h2 id="emiAmount">₹0</h2>
+        <div class="emi-breakdown" id="emiBreakdown"></div>
+        <a class="btn btn-primary" href="cars.html">Explore More Cars</a>
+      </aside>
+    </section>
+  </main>
+
+  <script src="database.js?v=20261024-fix1"></script>
+  <script src="script.js?v=20261024-fix1"></script>
+</body>
+</html>
